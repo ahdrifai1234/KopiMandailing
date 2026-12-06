@@ -8,6 +8,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.ImageButton;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Spinner;
@@ -71,6 +72,13 @@ public class MainActivity extends AppCompatActivity {
                 resetForm();
             }
         });
+
+        ImageButton btnAbout = findViewById(R.id.btnAbout);
+        btnAbout.setOnClickListener(v -> new AlertDialog.Builder(this)
+                .setTitle("Tentang Kopi Mandailing")
+                .setMessage("Aplikasi Kasir & Pemesanan Kopi Mandailing.\n\nDibuat untuk Tugas 1 Pemrograman Bergerak (IF702 - Universitas Siber Asia).")
+                .setPositiveButton("Tutup", null)
+                .show());
     }
 
     @Override

@@ -52,6 +52,16 @@
                 android:text="@string/subtitle_app"
                 android:textColor="@color/cream_bg"
                 android:textSize="13sp" />
+
+            <ImageButton
+                android:id="@+id/btnAbout"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Tentang Aplikasi"
+                android:src="@drawable/ic_info_about" />
         </RelativeLayout>
 
         <!-- CardView Form Pemesanan -->
@@ -179,20 +189,29 @@
                         android:id="@+id/btnReset"
                         style="@style/Widget.MaterialComponents.Button.OutlinedButton"
                         android:layout_width="0dp"
-                        android:layout_height="wrap_content"
+                        android:layout_height="52dp"
                         android:layout_marginEnd="8dp"
                         android:layout_weight="1"
+                        android:maxLines="1"
                         android:text="@string/btn_reset"
-                        android:textColor="@color/coffee_primary" />
+                        android:textColor="@color/coffee_primary"
+                        android:textSize="13sp" />
 
                     <Button
                         android:id="@+id/btnProses"
                         android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1.4"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
                         android:backgroundTint="@color/coffee_accent"
+                        android:maxLines="1"
                         android:text="@string/btn_proses"
-                        android:textColor="@color/white" />
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        app:icon="@drawable/ic_order_coffee"
+                        app:iconGravity="textStart"
+                        app:iconPadding="6dp"
+                        app:iconSize="18dp"
+                        app:iconTint="@color/white" />
                 </LinearLayout>
 
             </LinearLayout>
