@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kopi Mandailing</string>
+    <string name="subtitle_app">Kasir &amp; Pemesanan Kopi Nusantara</string>
+    <string name="label_form_title">Form Pemesanan Kopi</string>
+    <string name="hint_nama_pelanggan">Nama Pelanggan</string>
+    <string name="hint_jumlah_gelas">Jumlah Gelas</string>
+    <string name="label_menu_kopi">Pilih Varian Kopi:</string>
+    <string name="label_ukuran">Ukuran Gelas:</string>
+    <string name="rb_reguler">Reguler (Standar)</string>
+    <string name="rb_large">Large (+Rp5.000)</string>
+    <string name="label_tambahan">Tambahan / Topping:</string>
+    <string name="cb_extra_shot">Extra Shot Espresso (+Rp5.000)</string>
+    <string name="cb_gula_aren">Gula Aren Organik (+Rp3.000)</string>
+    <string name="cb_oat_milk">Oat Milk (+Rp7.000)</string>
+    <string name="btn_proses">Proses Pesanan</string>
+    <string name="btn_reset">Reset Form</string>
+
+    <string name="title_detail">Struk Pembayaran</string>
+    <string name="btn_share">Bagikan Struk</string>
+    <string name="btn_hubungi">Hubungi Kasir</string>
+    <string name="btn_kembali">Pesanan Baru</string>
+    <string name="nomor_kasir">081234567890</string>
+
+    <string-array name="menu_kopi_array">
+        <item>Kopi Mandailing Tubruk - Rp18.000</item>
+        <item>Kopi Susu Gula Aren - Rp22.000</item>
+        <item>Mandailing Espresso - Rp15.000</item>
+        <item>Mandailing V60 Manual Brew - Rp25.000</item>
+    </string-array>
+</resources>
